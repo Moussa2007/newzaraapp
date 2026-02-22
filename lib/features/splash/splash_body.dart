@@ -27,7 +27,7 @@ class _SplashBodyState extends State<SplashBody> {
       color: AppColors.primary,
       width: double.infinity,
       height: double.infinity,
-      child: Center(child: Text('ZARA', style: AppTextStyles.headingZara)),
+      child: Center(child: Text('ZARAra', style: AppTextStyles.headingZara)),
     );
   }
 }
