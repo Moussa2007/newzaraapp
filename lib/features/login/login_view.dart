@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:newzaraapp/features/login/login_body.dart';
+
 
 class LoginView extends StatelessWidget {
   const LoginView({super.key});
@@ -7,7 +7,7 @@ class LoginView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: LoginBody(),
+      
     );
   }
 }
